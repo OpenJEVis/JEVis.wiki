@@ -100,8 +100,11 @@ nano ${JEVIS_HOME}/etc/jevis.xml
 nano ${JEVIS_HOME}/etc/jevis.conf
 ```
  
+# Webservice installation
 
-Start the JEVis services if installed.
+Copy the jewebservice.service template into systemd
 ``` bash
-sudo service start jewebservice
+sudo cp $JEVIS_TEMPLATE/jewebservice.service /etc/systemd/system/jewebservice.service
+sudo systemctl enable jewebservice.service 
+sudo systemctl start jewebservice.service 
 ```
