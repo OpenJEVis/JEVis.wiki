@@ -68,7 +68,7 @@ cd JEVisControlCenter/
 mvn clean install -Dskipjnlp=install -Dstore.password=password -Dkey.password=password -Djevisserver=10.1.1.85
 ```
 
-## JEVis envirment
+## JEVis environment
 Copy and edit the jevis envirment file.
 ``` bash
 cp ~/jevis/var/templates/jevis.env ~/jevis/etc/
