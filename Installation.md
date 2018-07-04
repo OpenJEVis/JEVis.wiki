@@ -106,5 +106,6 @@ Copy the jewebservice.service template into systemd
 ``` bash
 sudo cp $JEVIS_TEMPLATE/jewebservice.service /etc/systemd/system/jewebservice.service
 sudo systemctl enable jewebservice.service 
+sudo systemctl daemon-reload
 sudo systemctl start jewebservice.service 
 ```
