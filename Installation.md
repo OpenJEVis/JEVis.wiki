@@ -22,6 +22,7 @@ Create the database and user.
 ``` bash
 sudo mysql
 mysql> create database jevis;
+mysql> use jevis;
 mysql> grant all on jevis.* to jevis@localhost identified by 'jevispw';
 ```
 
