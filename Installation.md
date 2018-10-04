@@ -13,7 +13,7 @@ sudo apt-get install oracle-java8-installer maven
 My-SQL
 ``` bash
 sudo apt install mysql-server
-sudo mysql_secure_installatio
+sudo mysql_secure_installation
 ```
 
 ## MySQL Settings
