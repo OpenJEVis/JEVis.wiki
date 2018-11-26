@@ -3,11 +3,12 @@
 This installation is tested with Ubuntu Server 18.04
 
 # Requirements installation
-Java 8 and Maven
+Java 8 & Apache and Maven
 ``` bash
+apt-get install -y python-software-properties
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
-sudo apt-get install oracle-java8-installer maven
+sudo apt-get install oracle-java8-installer maven apache2
 ```
 
 My-SQL
