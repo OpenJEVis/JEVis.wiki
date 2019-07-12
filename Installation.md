@@ -34,14 +34,13 @@ Clone and Build as jevis user in his home directory
 cd  
 git clone https://github.com/OpenJEVis/jevis.git
 cd jevis
-mvn package
 ```
 
 ## Configuration
 
 Update the password for the jevis mysql user in in config file of the mysql sub project. 
 ``` bash
-nano mysql/pom.xml
+nano mysqldb/pom.xml
 
 set <database.usersname> and <database.password>
 
