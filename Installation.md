@@ -5,15 +5,23 @@ This installation is tested with Ubuntu Server 18.04
 # Requirements installation
 Java 8 & Apache and Maven
 ``` bash
-apt-get install -y python-software-properties
-sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
-sudo apt-get install oracle-java8-installer maven apache2
+sudo apt-get install maven apache2 mysql-server git
 ```
+Oracle Java JDK-8
+Download jdk-8u201-linux-x64.tar.gz from the [Oracle Archiev](https://www.oracle.com/technetwork/java/javase/downloads/java-archive-javase8-2177648.html) and put it into /opt/
+
+``` bash
+cd /opt
+tar xfz jdk-8u201-linux-x64.tar.gz
+chown root:root -R jdk1.8.0_201
+sudo update-alternatives --install "/usr/bin/java" "java" "/opt/jdk1.8.0_201/bin/java" 1
+sudo update-alternatives --set "java" "/opt/jdk1.8.0_201/bin/java"
+```
+
 
 My-SQL
 ``` bash
-sudo apt install mysql-server
 sudo mysql_secure_installation
 ```
 
@@ -47,6 +55,7 @@ set <database.usersname> and <database.password>
 ```
 Install the Database
 ``` bash
+cd mysqldb
 mvn compile flyway:migrate
 ```
 
@@ -89,16 +98,25 @@ source /home/jevis/jevis/etc/jevis.env
 ```
 
 ## JEVis Configuration
-Templates for the configuration file can be foun in ${JEVIS_HOME/etc}
-Copy and edit all configuration file to match your settings.
+Templates for the configuration file can be found in ${JEVIS_HOME/etc}
+Copy all configuration file templates into the ${JEVIS_HOME}/etc/ folder.
 ``` bash
-cp $JEVIS_TEMPLATE/webservice.xml ${JEVIS_HOME}/etc/webservice.xml 
+cp $JEVIS_TEMPLATE/webservice.xml ${JEVIS_HOME}/etc/ 
 cp $JEVIS_TEMPLATE/jevis.xml ${JEVIS_HOME}/etc/
-cp $JEVIS_TEMPLATE/jevis.conf ${JEVIS_HOME}/etc/
+```
 
+Customize the JEWebservice configuration settings in webservice.xml . 
+* Set the <password> under <datasource> to match your jevis user password.
+* Set the <uri> under <webservice> to match your server Domain:Port settings. For example "http://192.168.1.127:8000/"
+``` bash
 nano ${JEVIS_HOME}/etc/webservice.xml
+```
+
+Customize the Services configuration settings in jevis.xml . 
+* Set <host> to the same setting as the <uri> in the webservice.xml
+* Set the <authentication> -  <jevispass> to the password you plant to use for the user. NOTE: the password is not yet set but we will do it in an later step.
+``` bash
 nano ${JEVIS_HOME}/etc/jevis.xml
-nano ${JEVIS_HOME}/etc/jevis.conf
 ```
  
 # Webservice installation
