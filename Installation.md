@@ -8,7 +8,7 @@ Java 8 & Apache and Maven
 sudo apt-get update
 sudo apt-get install maven apache2 mysql-server git
 ```
-Oracle Java JDK-8
+# Oracle Java JDK-8
 Download jdk-8u201-linux-x64.tar.gz from the [Oracle Archiev](https://www.oracle.com/technetwork/java/javase/downloads/java-archive-javase8-2177648.html) and put it into /opt/
 
 ``` bash
@@ -19,8 +19,7 @@ sudo update-alternatives --install "/usr/bin/java" "java" "/opt/jdk1.8.0_201/bin
 sudo update-alternatives --set "java" "/opt/jdk1.8.0_201/bin/java"
 ```
 
-
-My-SQL
+Set the MySQL root password
 ``` bash
 sudo mysql_secure_installation
 ```
