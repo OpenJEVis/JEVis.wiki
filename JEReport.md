@@ -1,5 +1,5 @@
 # Description
-The periodic report is an automatic report which will be executed periodically and will be repeated until the end of time.
+The periodic report is an automatic report which will be executed periodically and will be repeated until the end of time. The language in the report template used for formulas is [JEXL](http://commons.apache.org/proper/commons-jexl/).
 
 # Features
 * Send the Report to the user via Email
