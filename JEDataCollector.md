@@ -1,0 +1,2 @@
+# Description
+JEDataCollector represents an automated data collecting service. JEDataCollector enables the JEVis system to read-out data from different types of data servers, for instance FTP and HTTP servers.
