@@ -9,6 +9,11 @@ JEReport represents an automated report generator. JEReport enables the JEVis sy
 * The report will only generated if the last time stamp for all data is bigger than "last report"+Period. 
 
 # Usage
+User comments to define data input into the template
+_jx:area(lastCell="X1")_ defines the area which contains formulas in comments, take care not to have normal excel formulas in the defined area. It is possible to use multiple comments of this in one sheet.
+
+_jx:each(items="VARIABLE_NAME.value" var="data" lastCell="D3")_ fills data from a data row downwards into the template. This data is called with ${data.value}. Further possible calls are .timestamp, .unit for standard data objects. On other objects all attributes will be generated and can be called by data.ATTRIBUTE_NAME.
+
 
 # Important
 formatting needs to be in English language, e.g. using formula =TEXT(!Data0.B1, "YYYY")
