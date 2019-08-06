@@ -65,22 +65,11 @@ cd ~/jevis
 mvn clean install
 ```
 
-(Optional)Create an signed Control Center. Set the jevisserver and password parameters 
+## JEVis environment setting
+Copy and edit the jevis environment file.
 ``` bash
-cd ~/jevis
-keytool -genkey -alias jevis \
-    -deststoretype pkcs12 -keysize 4096 \
-    -keyalg RSA -keystore etc/keystore.jks \
-    -dname "CN=JEVis, OU=OpenJEVis, O=, L=, S=, C=DE" \
-    -storepass password -keypass password
-cd JEVisControlCenter/ 
-mvn clean install -Dskipjnlp=install -Dstore.password=password -Dkey.password=password -Djevisserver=10.1.1.85
-```
-
-## JEVis environment
-Copy and edit the jevis envirment file.
-``` bash
-cp ~/jevis/var/templates/jevis.env ~/jevis/etc/
+sudo mkdir /etc/jevis/
+sudo cp ~/jevis/var/templates/jevis.env /etc/jevis/
 ```
 
 Add the envirement file the the ~/.profile
@@ -118,7 +107,7 @@ Customize the Services configuration settings in jevis.xml .
 nano ${JEVIS_HOME}/etc/jevis.xml
 ```
  
-# Webservice installation
+# Webservice deamon installation
 
 Copy the jewebservice.service template into systemd
 ``` bash
@@ -127,3 +116,18 @@ sudo systemctl enable jewebservice.service
 sudo systemctl daemon-reload
 sudo systemctl start jewebservice.service 
 ```
+
+# Webpage and Webstart
+
+(Optional)Create an signed Control Center. Set the jevis server and password parameters 
+``` bash
+cd ~/jevis
+keytool -genkey -alias jevis \
+    -deststoretype pkcs12 -keysize 4096 \
+    -keyalg RSA -keystore etc/keystore.jks \
+    -dname "CN=JEVis, OU=OpenJEVis, O=, L=, S=, C=DE" \
+    -storepass password -keypass password
+cd JEVisControlCenter/ 
+mvn clean install -Dskipjnlp=install -Dstore.password=password -Dkey.password=password -Djevisserver=10.1.1.85
+```
+
