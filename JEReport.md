@@ -17,5 +17,6 @@ _jx:each(items="VARIABLE_NAME.value" var="data" lastCell="D3")_ fills data from 
 
 # Important
 formatting needs to be in English language, e.g. using formula =TEXT(!Data0.B1, "YYYY")
+Variable names are not allowed to start with numbers!!!
 
 # FAQ
