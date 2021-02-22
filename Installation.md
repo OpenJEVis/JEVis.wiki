@@ -19,6 +19,11 @@ sudo update-alternatives --install "/usr/bin/java" "java" "/opt/jdk1.8.0_201/bin
 sudo update-alternatives --set "java" "/opt/jdk1.8.0_201/bin/java"
 ```
 
+Install Libreoffice for Reporting.
+``` bash
+sudo apt install libreoffice 
+```
+
 Set the MySQL root password
 ``` bash
 sudo mysql_secure_installation
