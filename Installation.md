@@ -101,6 +101,7 @@ cp $JEVIS_TEMPLATE/jevis.xml ${JEVIS_HOME}/etc/
 Customize the JEWebservice configuration settings in webservice.xml . 
 * Set the <password> under <datasource> to match your jevis user password.
 * Set the <uri> under <webservice> to match your server Domain:Port settings. For example "http://192.168.1.127:8000/"
+* Set the <jeccversion> under <webservice> to match the current JEVis Control Center version
 ``` bash
 nano ${JEVIS_HOME}/etc/webservice.xml
 ```
