@@ -54,7 +54,7 @@ Update the password for the jevis mysql user in in config file of the mysql sub 
 ``` bash
 nano mysqldb/pom.xml
 
-set <database.usersname> and <database.password>
+set \<database.usersname> and \<database.password>
 
 ```
 Install the Database
@@ -99,16 +99,16 @@ cp $JEVIS_TEMPLATE/jevis.xml ${JEVIS_HOME}/etc/
 ```
 
 Customize the JEWebservice configuration settings in webservice.xml . 
-* Set the \<password> under <datasource> to match your jevis user password.
-* Set the \<uri> under <webservice> to match your server Domain:Port settings. For example "http://192.168.1.127:8000/"
-* Set the \<jeccversion> under <webservice> to match the current JEVis Control Center version
+* Set the \<password> under \<datasource> to match your jevis user password.
+* Set the \<uri> under \<webservice> to match your server Domain:Port settings. For example "http://192.168.1.127:8000/"
+* Set the \<jeccversion> under \<webservice> to match the current JEVis Control Center version
 ``` bash
 nano ${JEVIS_HOME}/etc/webservice.xml
 ```
 
 Customize the Services configuration settings in jevis.xml . 
-* Set <host> to the same setting as the <uri> in the webservice.xml
-* Set the <authentication> -  <jevispass> to the password you plant to use for the user. NOTE: the password is not yet set but we will do it in an later step.
+* Set \<host> to the same setting as the \<uri> in the webservice.xml
+* Set the \<authentication> - \<jevispass> to the password you plant to use for the user. NOTE: the password is not yet set but we will do it in an later step.
 ``` bash
 nano ${JEVIS_HOME}/etc/jevis.xml
 ```
