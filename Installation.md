@@ -118,6 +118,14 @@ if webservice is running on port 443:
 ``` bash
 sudo setcap CAP_NET_BIND_SERVICE=+eip /opt/jdk1.8.0_201/bin/java
 ```
+Add libjli to the trusted shared libarys
+``` bash
+sudo nano /etc/ld.so.conf.d/java.conf
+(add)                     
+/opt/jdk1.8.0_251/lib/amd64/jli
+/opt/jdk1.8.0_251/jre/lib/amd64/jli
+```
+
 
 Copy the jewebservice.service template into systemd
 ``` bash
