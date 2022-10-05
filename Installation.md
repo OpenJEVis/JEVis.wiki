@@ -134,6 +134,41 @@ sudo systemctl enable jewebservice.service
 sudo systemctl daemon-reload
 sudo systemctl start jewebservice.service 
 ```
+# Coronjob
+Edit Cronjobs
+``` bash
+sudo crontab -e
+```
+add the follwing lines:
+``` bash
+0       5       *       *       *       systemctl stop jestatus.service
+0       5       *       *       *       systemctl stop jereport.service
+0       5       *       *       *       systemctl stop jecalc.service
+0       5       *       *       *       systemctl stop jedataprocessor.service
+0       5       *       *       *       systemctl stop jealarm.service
+0       5       *       *       *       systemctl stop jedatacollector.service
+0       5       *       *       *       systemctl stop jenotifier
+0       5       *       *       *       systemctl stop jewebservice.service
+
+15      6       *       *       *       systemctl restart jewebservice.service
+16      6       *       *       *       systemctl restart jedatacollector.service
+20      6       *       *       *       systemctl restart jedataprocessor.service
+22      6       *       *       *       systemctl restart jecalc.service
+24      6       *       *       *       systemctl restart jenotifier.service
+25      6       *       *       *       systemctl restart jealarm.service
+30      6       *       *       *       systemctl restart jereport.service
+0       7       *       *       *       systemctl restart jestatus.service
+
+0       0       *       *       0       > /home/jevis/jevis/var/log/jewebservice.log
+0       0       *       *       0       > /home/jevis/jevis/var/log/jedatacollector.log
+0       0       *       *       0       > /home/jevis/jevis/var/log/jedataprocessor.log
+0       0       *       *       0       > /home/jevis/jevis/var/log/jecalc.log
+0       0       *       *       0       > /home/jevis/jevis/var/log/jereport.log
+0       0       *       *       0       > /home/jevis/jevis/var/log/jealarm.log
+0       0       *       *       0       > /home/jevis/jevis/var/log/jestatus.log
+0       0       *       *       0       > /home/jevis/jevis/var/log/jenotifier.log
+```
+
 
 # Webpage and Webstart
 
