@@ -134,7 +134,7 @@ sudo systemctl enable jewebservice.service
 sudo systemctl daemon-reload
 sudo systemctl start jewebservice.service 
 ```
-# Coronjob
+# Cronjobs
 Edit Cronjobs
 ``` bash
 sudo crontab -e
