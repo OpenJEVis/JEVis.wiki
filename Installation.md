@@ -77,7 +77,7 @@ sudo mkdir /etc/jevis/
 sudo cp ~/jevis/var/templates/jevis.env /etc/jevis/
 ```
 
-Add the envirement file the the ~/.profile
+Add the environment file the the ~/.profile
 ``` bash
 nano ~/.profile
 
