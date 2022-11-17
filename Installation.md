@@ -122,8 +122,8 @@ Add libjli to the trusted shared libarys
 ``` bash
 sudo nano /etc/ld.so.conf.d/java.conf
 (add)                     
-/opt/jdk1.8.0_251/lib/amd64/jli
-/opt/jdk1.8.0_251/jre/lib/amd64/jli
+/opt/jdk1.8.0_201/lib/amd64/jli
+/opt/jdk1.8.0_201/jre/lib/amd64/jli
 ```
 
 
