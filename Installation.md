@@ -150,14 +150,14 @@ add the follwing lines:
 0       5       *       *       *       systemctl stop jenotifier
 0       5       *       *       *       systemctl stop jewebservice.service
 
-15      6       *       *       *       systemctl restart jewebservice.service
-16      6       *       *       *       systemctl restart jedatacollector.service
-20      6       *       *       *       systemctl restart jedataprocessor.service
-22      6       *       *       *       systemctl restart jecalc.service
-24      6       *       *       *       systemctl restart jenotifier.service
-25      6       *       *       *       systemctl restart jealarm.service
-30      6       *       *       *       systemctl restart jereport.service
-0       7       *       *       *       systemctl restart jestatus.service
+15      5       *       *       *       systemctl restart jewebservice.service
+16      5       *       *       *       systemctl restart jedatacollector.service
+20      5       *       *       *       systemctl restart jedataprocessor.service
+22      5       *       *       *       systemctl restart jecalc.service
+24      5       *       *       *       systemctl restart jenotifier.service
+25      5       *       *       *       systemctl restart jealarm.service
+30      5       *       *       *       systemctl restart jereport.service
+0       6       *       *       *       systemctl restart jestatus.service
 
 0       0       *       *       0       > /home/jevis/jevis/var/log/jewebservice.log
 0       0       *       *       0       > /home/jevis/jevis/var/log/jedatacollector.log
