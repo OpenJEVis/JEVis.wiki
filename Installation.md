@@ -36,7 +36,9 @@ Create the database and user.
 sudo mysql
 mysql> create database jevis;
 mysql> use jevis;
-mysql> grant all on jevis.* to jevis@localhost identified by 'jevispw';
+mysql> CREATE USER 'jevis'@'%' IDENTIFIED BY 'IhrPasswort';
+mysql> GRANT ALL PRIVILEGES ON jevis.* TO 'jevis'@'%';
+mysql> FLUSH PRIVILEGES;
 ```
 
 ## JEVisCore Download
