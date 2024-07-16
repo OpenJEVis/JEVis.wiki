@@ -34,6 +34,7 @@ Create the database and user.
 
 ``` bash
 sudo mysql
+mysql> SET @@global.time_zone='+00:00';
 mysql> create database jevis;
 mysql> use jevis;
 mysql> CREATE USER 'jevis'@'%' IDENTIFIED BY 'IhrPasswort';
