@@ -85,7 +85,7 @@ Add the environment file the the ~/.profile
 nano ~/.profile
 
 (add)
-source /etc/jevis.env
+source /etc/jevis/jevis.env
 ```
 
 Re login or manually load the environment file
